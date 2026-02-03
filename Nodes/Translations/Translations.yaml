@@ -1,0 +1,21 @@
+Name: Translations
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [6,2],
+    "Body": [
+     "","en-US",
+     "FitWidth","Fit Width",
+     "CustomLevel","Custom Level",
+     "FitHeight","Fit Height",
+     "ActualSize","Actual Size",
+     "FitPage","Fit Page"
+    ]
+   }

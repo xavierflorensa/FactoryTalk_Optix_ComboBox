@@ -1,0 +1,39 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Class: DataType
+  Name: ModeEnum
+  Id: g=1758d27f5b5e8cbc6ea5db268cd852e0
+  Supertype: Enumeration
+  EnumDefinition: 
+   {
+    "Name": "ModeEnum",
+    "DataType": {
+     "IdType": 2,
+     "Id": "1758d27f5b5e8cbc6ea5db268cd852e0",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Value0",
+      "Value": 0,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "Mode mm"
+      }
+     },{
+      "Name": "Value1",
+      "Value": 1,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "Mode graus"
+      }
+     }]
+   }
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"LocaleId":"en-US","Text":"Mode mm"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"LocaleId":"en-US","Text":"Mode graus"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]

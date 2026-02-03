@@ -1,0 +1,44 @@
+Project:
+ Name: FactoryTalk_Optix_ComboBox
+ GUID: 34717ce6c3e4058e78fa06755231d586
+ ProjectNamespaceIndex: 7
+ Description: ''
+ Company: ''
+ Copyright: ''
+ FormatVersion: 1
+ ProductVersion: 1.6
+ CoreVersion: 4.2
+ Dependencies:
+  2:
+   Uri: 'urn:FTOptix:CoreBase'
+   Module: FTOptix.CoreBase
+   Version: 5.0
+  3:
+   Uri: 'urn:FTOptix:UI'
+   Module: FTOptix.UI
+   Version: 18.1
+  4:
+   Uri: 'urn:FTOptix:Retentivity'
+   Module: FTOptix.Retentivity
+   Version: 1.0
+  5:
+   Uri: 'urn:FTOptix:HMIProject'
+   Module: FTOptix.HMIProject
+   Version: 7.1
+  6:
+   Uri: 'urn:FTOptix:NativeUI'
+   Module: FTOptix.NativeUI
+   Version: 3.1
+ Statistics:
+  TotalNodeCount: 152
+  Objects: 74
+  ObjectTypes: 1
+  Variables: 76
+  VariableTypes: 0
+  DataTypes: 1
+  Methods: 0
+  References: 1
+  ReferenceTypes: 0
+  Files: 22
+ Nodes:
+ - File: Nodes/FactoryTalk_Optix_ComboBox.yaml
