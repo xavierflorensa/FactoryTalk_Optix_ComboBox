@@ -30,10 +30,10 @@ Project:
    Module: FTOptix.NativeUI
    Version: 3.1
  Statistics:
-  TotalNodeCount: 152
-  Objects: 74
+  TotalNodeCount: 169
+  Objects: 77
   ObjectTypes: 1
-  Variables: 76
+  Variables: 90
   VariableTypes: 0
   DataTypes: 1
   Methods: 0
