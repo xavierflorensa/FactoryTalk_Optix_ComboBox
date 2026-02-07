@@ -1,0 +1,11 @@
+Name: Controller Tags
+Type: FolderType
+Children:
+- Name: MODE
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "MODE"

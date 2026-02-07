@@ -29,16 +29,24 @@ Project:
    Uri: 'urn:FTOptix:NativeUI'
    Module: FTOptix.NativeUI
    Version: 3.1
+  8:
+   Uri: 'urn:FTOptix:RAEtherNetIP'
+   Module: FTOptix.RAEtherNetIP
+   Version: 6.3
+  9:
+   Uri: 'urn:FTOptix:CommunicationDriver'
+   Module: FTOptix.CommunicationDriver
+   Version: 3.0
  Statistics:
-  TotalNodeCount: 169
-  Objects: 77
+  TotalNodeCount: 225
+  Objects: 88
   ObjectTypes: 1
-  Variables: 90
+  Variables: 135
   VariableTypes: 0
   DataTypes: 1
   Methods: 0
-  References: 1
+  References: 7
   ReferenceTypes: 0
-  Files: 22
+  Files: 28
  Nodes:
  - File: Nodes/FactoryTalk_Optix_ComboBox.yaml
